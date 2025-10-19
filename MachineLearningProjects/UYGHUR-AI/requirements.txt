@@ -1,0 +1,9 @@
+streamlit
+easyocr
+transformers
+torch
+torchaudio
+sounddevice
+wavio
+streamlit-mic-recorder
+tf-keras
